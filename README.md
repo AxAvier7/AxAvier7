@@ -23,12 +23,30 @@ I enjoy exploring different areas of computer science, from desktop and web appl
 - 🧩 Particularly interested in software engineering, compilers and programming languages.
 - 🚀 Always learning and working on new projects.
 
+## 🆕 Latest Updates
+
+### [Victoria II Companion](https://github.com/AxAvier7/Vic2_Companion) — v0.4.2 (Dec 2026)
+
+- **All 8 Great Power influence spheres** are now detected from saves, with charts for GDP, share of world GDP, GDP distribution by member, production, population, armies, navies, trade and gold income.
+- Puppets and subject states are shown as badges inside each sphere table.
+- **Multiple save selection** in the Evolution tab (Shift+click or drag), with selections preserved when switching tabs.
+- **Automatic country lineages:** assigning a predecessor tag in one save now applies it to older/newer compatible saves where the current tag is absent, also used in comparisons and exports.
+- Full **Spanish/English interface** and folder watching with automatic reload of new saves.
+
+### [MERX — Delivery Route Management](https://github.com/Jcyern/Management-for-the-automatic-generation-of-delivery-routes) (Dec 2026)
+
+- Routes now enforce a **single distribution center** for their orders; driver assignment is validated and drivers are filtered by the route's center.
+- Role-based dashboards with real API metrics, **Redis presence tracking**, automatic logout on token expiry and admin access to reschedules.
+- Administrative user management with soft deletes, session revocation and inactive users hidden from selectors.
+- Duplicate-order warnings, reporting cleanup, a public landing page and an updated technical report.
+
 ## 🛠️ Technologies & Tools
 
 **Programming Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-DEA584?style=flat&logo=rust&logoColor=black" alt="Rust" />
   <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Haskell-5D4F85?style=flat&logo=haskell&logoColor=white" alt="Haskell" />
@@ -43,6 +61,10 @@ I enjoy exploring different areas of computer science, from desktop and web appl
 <p>
   <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat&logo=tauri&logoColor=black" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Neo4j-018BFF?style=flat&logo=neo4j&logoColor=white" alt="Neo4j" />
   <img src="https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white" alt="Unity" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" />
@@ -56,9 +78,25 @@ I enjoy exploring different areas of computer science, from desktop and web appl
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white" alt="LaTeX" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white" alt="Markdown" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
 ## 🌟 Featured Projects
+
+### [Victoria II Companion](https://github.com/AxAvier7/Vic2_Companion)
+
+**Rust | Tauri | Svelte | TypeScript**
+
+A lightweight, portable Windows desktop app for analyzing **Victoria II** saves from the base game and mods, without needing Java.
+
+Features include:
+
+- Wars: summaries, filters, participants, war goals, casualties per side and battles with leaders and units.
+- Economy: GDP, GDP per capita, world market, prices, inflation, products, the 8 influence spheres and real game/mod product icons.
+- History and comparison: snapshots of every analyzed save and changes by country, product and war.
+- Evolution: timeline of any country, folder scanning, multi-select of saves and manual country lineages for formable nations and tag changes.
+- Multi-mod loading with configurable priority, automatic mod detection and dependency resolution.
+- JSON, CSV and PNG exports, plus Spanish/English UI, automatic reload and a save-folder watcher.
 
 ### [Vet Companion](https://github.com/AxAvier7/Vet-Companion)
 
@@ -132,9 +170,16 @@ Includes a test suite with 75 assertions.
 
 ### [MERX — Automatic Delivery Route Generation](https://github.com/Jcyern/Management-for-the-automatic-generation-of-delivery-routes)
 
-A collaborative project focused on managing delivery operations and the automatic generation of delivery routes.
+**TypeScript | PostgreSQL/Prisma | Neo4j | Redis | Docker**
 
-I made significant contributions to the project as part of the development team.
+A full-stack system for managing delivery operations and automatically generating routes from orders, zones and distribution centers. I contributed as part of the development team across validation, tests, documentation and tooling.
+
+Key features:
+
+- Order, zone, center and vehicle management, with duplicate-order detection.
+- Automatic route generation with consistency checks (single center, authorized users) and driver assignment filtered by distribution center.
+- Role-based dashboards with real metrics, user presence and reschedule views.
+- Reports and comparisons with PDF export, plus a public landing page and local seed data for development.
 
 ## 🚀 Other Projects
 
