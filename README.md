@@ -87,7 +87,7 @@ I enjoy exploring different areas of computer science, from desktop and web appl
 
 **Rust | Tauri | Svelte | TypeScript**
 
-A lightweight, portable Windows desktop app for analyzing **Victoria II** saves from the base game and mods, without needing Java.
+A lightweight, portable Windows desktop app for analyzing **Victoria II** saves from the base game and mods.
 
 Features include:
 
