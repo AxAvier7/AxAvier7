@@ -98,21 +98,6 @@ Features include:
 - Multi-mod loading with configurable priority, automatic mod detection and dependency resolution.
 - JSON, CSV and PNG exports, plus Spanish/English UI, automatic reload and a save-folder watcher.
 
-### [Vet Companion](https://github.com/AxAvier7/Vet-Companion)
-
-**TypeScript | React | Electron | SQLite**
-
-An offline-first desktop application for managing veterinary medical records.
-
-Features include:
-
-- Importing and processing DOCX medical records.
-- Patient, owner and consultation management.
-- Full medical record editing and revision history.
-- Version comparison and restoration.
-- DOCX export and database backups.
-- Automated tests for data processing and application logic.
-
 ### [Student Support](https://github.com/AxAvier7/Student-Companion)
 
 **Python | Tkinter | Telethon | SQLite**
